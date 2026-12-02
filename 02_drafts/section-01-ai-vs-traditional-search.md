@@ -29,7 +29,6 @@ Critically, search may distort not only what people retain but also what they be
 - 无因果越界：cond 是随机化，可用因果动词；其余一律关联措辞。
 - Vaccaro et al. (2024) 未用（300 词预算内可省，必要时作背景一句）。
 
-## 待办
+## 版本与引用
 
-- [ ] 取 Spatharioti CHI 2025 发表版全文（Effects of LLM-based Search on Decision Making: Speed, Accuracy, and Overreliance），核对与 arXiv 2307.03744 差异后替换。
-- [ ] 规划表中 "Constable et al. (2025)" 系误记，正确引用为 Spatharioti et al.，已在决策日志更正。
+【全文】已核对 Spatharioti 的 CHI 2025 正式版，作者同意仅用于开场。Constable 等是另一篇研究，考察答案形式、题型、信任和记忆表现。检索时两篇各自登记。[正式版](https://doi.org/10.1145/3706598.3714082) · [Constable](https://doi.org/10.1016/j.tele.2025.102311) · [Reference 必读](../03_reviews/reference-guide.md)
