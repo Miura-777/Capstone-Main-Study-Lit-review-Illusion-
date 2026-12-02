@@ -1,6 +1,6 @@
 # 主研究文献筛选清单
 
-共 74 篇唯一 DOI。正文候选 20 篇，候补 32 篇，排除 22 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
+共 74 篇唯一 DOI。正文候选 21 篇，候补 31 篇，排除 22 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
 
 ## 正文候选
 
@@ -12,8 +12,9 @@
 | H2 | [Li Zeyuan 等，2025 · Understanding consumer personal traits in smart hotel choice: A diffusion of innovation approach](https://doi.org/10.1016/j.ijhm.2025.104273) | 【摘要】 | 推翻“酒店领域只研究知识与态度/出行”这种宽口径；未测预测−实际答题数或在三个已标价酒店中选择。 首批调全文再核实具体系数及直接／间接路径。 |
 | H2 竞争解释 | [Xu Jiaqi 等，2025 · The Impact of Recommender Type on Tourist Price Sensitivity to Travel Plans](https://doi.org/10.1177/00472875241261633) | 【全文】 | AI 与人类推荐旅行方案，价格敏感度受推荐者类型及独特性需求影响。illusion 的对象是推荐者；解释竞争路径。 |
 | H2 酒店 | [Hu Xingbao (Simon) 等，2020 · Determinants of consumers’ choices in hotel online searches: A comparison of consideration and booking stages](https://doi.org/10.1016/j.ijhm.2019.102370) | 【摘要】 | 分考虑与预订两个阶段的陈述选择实验。所列价格、评分等影响考虑阶段；区分阶段，不将同向排序解释为价格敏感度。 |
+| H2b | [Denizci Guillet 与 Mohammed，2024 · Understanding consumers' willingness to pay for online upselling of hotel rooms through the lens of psychological distance](https://doi.org/10.1016/j.tourman.2024.104887) | 【摘要】 | 观察的是出价和心理距离，不能推出已购客人面对同一固定价时的接受概率。 作者已批准用于 H2b 的升级 WTP 论述。 |
 | H2b | [Denizci Guillet Basak，2020 · Online upselling: Moving beyond offline upselling in the hotel industry](https://doi.org/10.1016/j.ijhm.2019.102322) | 【全文】 | 补全 DOI。不能以渠道描述证明心理机制或归因收入提升。 |
-| H2b | [Kim Esther L. 等，2021 · Turning Discounts Into Profits: Factors Influencing Online Purchasing Decisions for Hotel Add-on Items](https://doi.org/10.1177/1938965520935397) | 【全文】 | 最接近固定价行为的设计参考；实际因变量是意向评分，并未观察是/否付款。两次研究和不同指标分别引用。 |
+| H2b | [Kim Esther L. 等，2021 · Turning Discounts Into Profits: Factors Influencing Online Purchasing Decisions for Hotel Add-on Items](https://doi.org/10.1177/1938965520935397) | 【全文】 | 主研究先评购买可能性，再看到 US$50 并作假设性购买是／否选择。意外折扣施加于基础房价。可参考固定报价设计；损失厌恶或记忆高估均未作为机制检验。 |
 | H3 | [Klingbeil Artur 等，2024 · Trust and reliance on AI — An experimental study on the extent and costs of overreliance on AI](https://doi.org/10.1016/j.chb.2024.108352) | 【摘要】 | 采用建议是一项行为；没有据此识别基准信任 × 搜索方式对记忆差值的交互。 H3 首批调全文。 |
 | H3 旅游 | [Ali Faizan 等，2023 · Antecedents and consequences of travelers' trust towards personalized travel recommendations offered by ChatGPT](https://doi.org/10.1016/j.ijhm.2023.103588) | 【摘要】 | 旅行者评价个性化建议，考察对建议的信任与行为意向。不能替代前测基准信任、实际采纳或记忆交互。 |
 | H3 理论 | [Glikson Ella 等，2020 · Human Trust in Artificial Intelligence: Review of Empirical Research](https://doi.org/10.5465/annals.2018.0057) | 【摘要】 | AI 信任实证综述；区分信任的维度和情境，不能充当酒店交互的原始实验。 |
@@ -47,7 +48,6 @@
 | H2 风险 | [Sharifpour Mona 等，2014 · Investigating the Role of Prior Knowledge in Tourist Decision Making: A Structural Equation Model of Risk Perceptions and Information Search](https://doi.org/10.1177/0047287513500390) | 【摘要】 | 目的地先验主客观知识与旅游风险。横断面；各风险路径的方向不能由摘要补写。 |
 | H2b | [Cozzio Claudia 等，2025 · Add-on pricing approach to hotel guestroom customisation](https://doi.org/10.1080/13683500.2024.2330672) | 【摘要】 | 适合挑选升级内容。2024 为在线年，卷 28(2) 为 2025；原脚注 20 指另一网站。 |
 | H2b | [Denizci Guillet Basak 等，2022 · The joint influence of the timing and framing of an online upselling message on consumer perceptions: the roles of construal level and reactance](https://doi.org/10.1108/ijchm-11-2021-1375) | 【摘要】 | 结果为讯息态度，不是实际购买，也不检验错觉。 |
-| H2b | [Denizci Guillet 等，2024 · Understanding consumers' willingness to pay for online upselling of hotel rooms through the lens of psychological distance](https://doi.org/10.1016/j.tourman.2024.104887) | 【摘要】 | 观察的是出价和心理距离，不能推出已购客人面对同一固定价时的接受概率。 本轮推荐为 H2b 的升级WTP首选候补。 |
 | H2b | [Kim Esther L. 等，2021 · The windfall gain effect: Using a surprise discount to stimulate add-on purchases](https://doi.org/10.1016/j.ijhm.2021.102918) | 【摘要】 | 有助识别预算节余的替代解释；与 CHQ 的同作者论文另有 DOI，独立样本是否重叠未核。 |
 | H2b | [Noone Breffni M. 等，2026 · Fee-Based Upgrading for Hotel Revenue Management: Conditional and Bid Models Outperform Guaranteed Upgrades](https://doi.org/10.1177/19389655261416854) | 【摘要】 | 适合确定 H2b 的报价、履约条件与意向表述；没有测量记忆高估。 H2b 首选候补，仅核到摘要。 |
 | H2b | [Yılmaz Övünç 等，2022 · Strategic behavior for hotel standby upgrade programs: Empirical evidence and pricing implications](https://doi.org/10.1002/joom.1177) | 【摘要】 | 候补有可用性条件；经验/策略性等待不等于自评记忆高估。收益改善属于模型估算。 |

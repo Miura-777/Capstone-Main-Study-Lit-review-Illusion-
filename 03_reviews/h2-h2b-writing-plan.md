@@ -35,7 +35,7 @@
 
 ## H2b · 记忆高估与固定费用升级接受（约 100–120 词）
 
-1. 用 Kim & Tanford（2021）说明给定价格下的升级意向，用 Denizci Guillet & Mohammed（2024）补充在线升级出价与 WTP 的研究。按篇幅可用 Denizci Guillet（2020）补充运营背景。详见 [Reference 必读](reference-guide.md)。
+1. 首引已获作者批准的 Denizci Guillet & Mohammed（2024）说明酒店升级的出价与 WTP。如需交代给定报价后的接受／拒绝任务，再引 Kim & Tanford（2021），保留基础房价意外折扣的研究背景。按篇幅可用 Denizci Guillet（2020）补充运营背景。详见 [Reference 必读](reference-guide.md)。
 2. 前人考察折扣、思维风格或心理距离。本研究探索对已接触酒店事实的记忆高估是否与接受既定升级费相关。保留冻结的探索性 H2b。
 
 ## 禁写清单（红线）

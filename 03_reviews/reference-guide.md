@@ -1,6 +1,6 @@
 # Reference 必读｜HTMG4900 主研究的文献筛选与引用
 
-检索前先写下需要哪篇论文支持哪一句，再查看[逐篇筛选清单](literature-search/reference-register.md)。截至 2026-12-02，74 篇唯一 DOI 中有 20 篇正文候选、32 篇候补、22 篇排除。正文候选仍须按拟引用的句子核查；作者作最终取舍。[引用纪律](citation-policy.md)
+检索前先写下需要哪篇论文支持哪一句，再查看[逐篇筛选清单](literature-search/reference-register.md)。截至 2026-12-03，74 篇唯一 DOI 中有 21 篇正文候选、31 篇候补、22 篇排除。正文候选仍须按拟引用的句子核查；作者作最终取舍。[引用纪律](citation-policy.md)
 
 ## 一、什么研究能回答哪个问题？
 
@@ -32,4 +32,4 @@
 
 - 【全文】Spatharioti 等与 Constable 等是两篇独立论文。前者比较完成消费搜索任务的速度和正确性；后者研究不同类型答案的信任和记忆表现，简单事实题与操作说明题须分别报告。[Spatharioti](https://doi.org/10.1145/3706598.3714082) · [Constable](https://doi.org/10.1016/j.tele.2025.102311)
 - 【全文】作者已将 Rihn 等从正文和活跃候选中删除，保留历史排除记录。Borislow & Bartels 的 Study 4 限于主观专业度与自选配置估值，归入 H2。[Rihn](https://doi.org/10.1371/journal.pone.0255406) · [Borislow & Bartels](https://doi.org/10.1002/bdm.70073)
-- H2b 按所写命题选文献。【全文】Denizci Guillet（2020）用于酒店线上升级的运营背景。【全文】Kim & Tanford（2021）用于固定价加购意向及其条件，若引 WTP 数值须注明前测。【摘要】Denizci Guillet & Mohammed（2024）是升级 WTP 的优先候补，使用酒店实际出价及心理距离。三篇均未检验所选酒店事实的记忆高估。[2020 运营研究](https://doi.org/10.1016/j.ijhm.2019.102322) · [2021 固定价情境](https://doi.org/10.1177/1938965520935397) · [2024 升级出价与 WTP](https://doi.org/10.1016/j.tourman.2024.104887)
+- H2b 按所写命题选文献。【全文】Denizci Guillet（2020）用于酒店线上升级的运营背景。【全文】Kim & Tanford（2021）可用于固定价加购的研究设计。主研究先评意向，后在看到 US$50 时作假设性购买选择；意外折扣施加于基础房价。【摘要】Denizci Guillet & Mohammed（2024）已获作者批准，用于升级 WTP，使用酒店实际出价及心理距离。三篇均未检验所选酒店事实的记忆高估。[2020 运营研究](https://doi.org/10.1016/j.ijhm.2019.102322) · [2021 固定价情境](https://doi.org/10.1177/1938965520935397) · [2024 升级出价与 WTP](https://doi.org/10.1016/j.tourman.2024.104887)
