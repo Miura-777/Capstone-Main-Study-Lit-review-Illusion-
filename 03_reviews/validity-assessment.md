@@ -13,7 +13,7 @@
 | §1 AI vs 传统搜索 | ★★★★★ | Melumad & Yun (PNAS Nexus)、Spatharioti et al. (CHI 2025)、Stadler (CHB)、Fisher (Memory)、Ward (PNAS) | 全是通用知识任务、无商业情境——但正是本文切入点 |
 | §2 构念段 | ★★★★☆ | Gehlbach (PLOS ONE)、Alba & Hutchinson (JCR)、Carlson (JCR meta)、Fernandes (CHB) | 缝合点①：Gehlbach 测信息充足感，我们测记忆高估，须正面论证借名理由 |
 | §3 H2 | 直接 ★★☆☆☆ / 桥接 ★★★★☆ | Rihn、Borislow & Bartels Study 4、Hadar Sood Fox、Li/Jo/Xue、Donoghue、Han | 缝合点②：桥接文献构念各异；答法是 Carlson r=.37 转换器句 |
-| §3.5 H2b | 直接 ★☆☆☆☆ / 设计论证 ★★★☆☆ | Kim & Tanford CHQ、Denizci Guillet 系列、Noone & Mattila、Yılmaz (JOM)、Dowling | 直接证据为零；"为何纳入该设计"论证充分（真实营收场景 + 认知前因空白 + 思维风格钩子） |
+| §3.5 H2b | 直接 ★☆☆☆☆ / 设计论证 ★★★☆☆ | Denizci Guillet & Mohammed（2024）、Denizci Guillet（2020） | 已有酒店升级出价和运营证据；本次审查未识别直接检验记忆高估与固定费升级接受的研究。 |
 | §4 H3 | ★★★☆☆ | Lee & See (2004)、Klingbeil (CHB)、Dogru & Krämer、Buçinca、Chaiken & Maheswaran | 缝合点③：信任→行为依赖有证据，信任→元认知校准是推论，须写明为推论 |
 | §4.5 H4 | 不适用 | 搭车一两句 | 探索性标注即可 |
 

@@ -1,6 +1,6 @@
 # 主研究文献筛选清单
 
-共 74 篇唯一 DOI。正文候选 21 篇，候补 31 篇，排除 22 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
+共 74 篇唯一 DOI。正文候选 20 篇，候补 31 篇，排除 23 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
 
 ## 正文候选
 
@@ -14,7 +14,6 @@
 | H2 酒店 | [Hu Xingbao (Simon) 等，2020 · Determinants of consumers’ choices in hotel online searches: A comparison of consideration and booking stages](https://doi.org/10.1016/j.ijhm.2019.102370) | 【摘要】 | 分考虑与预订两个阶段的陈述选择实验。所列价格、评分等影响考虑阶段；区分阶段，不将同向排序解释为价格敏感度。 |
 | H2b | [Denizci Guillet 与 Mohammed，2024 · Understanding consumers' willingness to pay for online upselling of hotel rooms through the lens of psychological distance](https://doi.org/10.1016/j.tourman.2024.104887) | 【摘要】 | 观察的是出价和心理距离，不能推出已购客人面对同一固定价时的接受概率。 作者已批准用于 H2b 的升级 WTP 论述。 |
 | H2b | [Denizci Guillet Basak，2020 · Online upselling: Moving beyond offline upselling in the hotel industry](https://doi.org/10.1016/j.ijhm.2019.102322) | 【全文】 | 补全 DOI。不能以渠道描述证明心理机制或归因收入提升。 |
-| H2b | [Kim Esther L. 等，2021 · Turning Discounts Into Profits: Factors Influencing Online Purchasing Decisions for Hotel Add-on Items](https://doi.org/10.1177/1938965520935397) | 【全文】 | 主研究先评购买可能性，再看到 US$50 并作假设性购买是／否选择。意外折扣施加于基础房价。可参考固定报价设计；损失厌恶或记忆高估均未作为机制检验。 |
 | H3 | [Klingbeil Artur 等，2024 · Trust and reliance on AI — An experimental study on the extent and costs of overreliance on AI](https://doi.org/10.1016/j.chb.2024.108352) | 【摘要】 | 采用建议是一项行为；没有据此识别基准信任 × 搜索方式对记忆差值的交互。 H3 首批调全文。 |
 | H3 旅游 | [Ali Faizan 等，2023 · Antecedents and consequences of travelers' trust towards personalized travel recommendations offered by ChatGPT](https://doi.org/10.1016/j.ijhm.2023.103588) | 【摘要】 | 旅行者评价个性化建议，考察对建议的信任与行为意向。不能替代前测基准信任、实际采纳或记忆交互。 |
 | H3 理论 | [Glikson Ella 等，2020 · Human Trust in Artificial Intelligence: Review of Empirical Research](https://doi.org/10.5465/annals.2018.0057) | 【摘要】 | AI 信任实证综述；区分信任的维度和情境，不能充当酒店交互的原始实验。 |
@@ -68,6 +67,7 @@
 
 | 章节 | 研究与原文 | 核验层级 | 可引用的范围或排除原因 |
 | --- | --- | --- | --- |
+| H2b | [Kim Esther L. 等，2021 · Turning Discounts Into Profits: Factors Influencing Online Purchasing Decisions for Hotel Add-on Items](https://doi.org/10.1177/1938965520935397) | 【全文】 | 作者决定排除（2026-12-03）。研究聚焦基础房价的意外折扣与后续加购，未检验对所选酒店事实的记忆高估。 |
 | H2 | [Dimoka Angelika 等，2012 · On Product Uncertainty in Online Markets: Theory and Evidence1](https://doi.org/10.2307/41703461) | 【摘要】 | 二手车网络拍卖中的商品不确定性及价格溢价；未测消费者记忆，与酒店固定价任务距离大。 |
 | H2 | [GROHMANN ANTONIA 等，2025 · Earn More Tomorrow: Overconfidence, Income Expectations, and Consumer Indebtedness](https://doi.org/10.1111/jmcb.13157) | 【全文】 | 是相对排名偏差和观察关联；实验另操纵收入预期。正式卷期为 2025，2024 是在线年。 本轮筛选：金融投资、相对排名、借贷或金融配置离题，退出酒店消费推导。 |
 | H2 | [Hadar Liat 等，2013 · Subjective Knowledge in Consumer Financial Decisions](https://doi.org/10.1509/jmr.10.0518) | 【摘要】 | 投资金额不等于单价，也没有选后酒店事实测验。第 1、4 缺口共用此研究，只计一次。 本轮筛选：金融投资、相对排名、借贷或金融配置离题，退出酒店消费推导。 |
