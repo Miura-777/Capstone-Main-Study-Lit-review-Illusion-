@@ -1,6 +1,6 @@
 # 主研究文献筛选清单
 
-共 75 篇唯一 DOI。正文候选 21 篇，候补 31 篇，排除 23 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
+共 76 篇唯一 DOI。正文候选 22 篇，候补 31 篇，排除 23 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
 
 ## 正文候选
 
@@ -11,6 +11,7 @@
 | H2 | [Hadar Liat 等，2014 · When Knowledge Is Demotivating: Subjective Knowledge and Choice Overload](https://doi.org/10.1177/0956797614539165) | 【全文】 | 18% 对 31% 是主效应，χ²=7.2，p=.007；不能把 7.5 或大选择集单独配给这两个百分比。 |
 | H2 | [Li Zeyuan 等，2025 · Understanding consumer personal traits in smart hotel choice: A diffusion of innovation approach](https://doi.org/10.1016/j.ijhm.2025.104273) | 【摘要】 | 推翻“酒店领域只研究知识与态度/出行”这种宽口径；未测预测−实际答题数或在三个已标价酒店中选择。 首批调全文再核实具体系数及直接／间接路径。 |
 | H2 记忆与选择 | [Lynch, Marmorstein & Weigold，1988 · Choices from Sets Including Remembered Brands](https://doi.org/10.1086/209155) | 【摘要】 | 实验 1–2 区分可回忆的品牌属性与总体评价，说明易提取且被判断有区分力的信息如何进入选择。该经典实验与“记得印象还是记得事实”直接对应。未测预测减实际、酒店选择或选贵。此稿新增，待作者审阅。OpenAlex 2026-12-04 被引 570。 |
+| H2 搜索中形成的偏好 | [Russo, Meloy & Medvec，1998 · Predecisional distortion of product information](https://doi.org/10.1177/002224379803500403) | 【摘要】 | 两项消费者选择实验，逐项比较两个品牌，后续信息的评价倾向支持暂时领先的品牌；领先品牌改变，该偏向也随之改变。限于选择前对信息的评价，未测记忆差值、房价或升级接受。OpenAlex 2026-12-04 被引 339；经典研究直接检验比较中形成的偏好，新增供作者审核。 |
 | H2 竞争解释 | [Xu Jiaqi 等，2025 · The Impact of Recommender Type on Tourist Price Sensitivity to Travel Plans](https://doi.org/10.1177/00472875241261633) | 【全文】 | AI 与人类推荐旅行方案，价格敏感度受推荐者类型及独特性需求影响。illusion 的对象是推荐者；解释竞争路径。 |
 | H2 酒店 | [Hu Xingbao (Simon) 等，2020 · Determinants of consumers’ choices in hotel online searches: A comparison of consideration and booking stages](https://doi.org/10.1016/j.ijhm.2019.102370) | 【摘要】 | 陈述选择实验区分考虑与最终预订。作者摘要明确列出挂牌价、促销折扣、总体评分和评论数量影响预订阶段；预订热度另见考虑阶段。不要用该文推断位置和取消政策的具体效应。 |
 | H2b | [Denizci Guillet 与 Mohammed，2024 · Understanding consumers' willingness to pay for online upselling of hotel rooms through the lens of psychological distance](https://doi.org/10.1016/j.tourman.2024.104887) | 【摘要】 | 观察的是出价和心理距离，不能推出已购客人面对同一固定价时的接受概率。 作者已批准用于 H2b 的升级 WTP 论述。 |
