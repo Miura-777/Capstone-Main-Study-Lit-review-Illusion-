@@ -10,7 +10,7 @@ Gehlbach et al. (2024) described an *illusion of information adequacy*. People g
 
 Consumer research on knowledge calibration provides a basis for comparing a person’s judgment with an objective benchmark (Alba & Hutchinson, 2000). Carlson et al. (2009) found a moderate association between subjective and objective product knowledge across consumer samples. That association leaves open whether a particular individual overestimates or underestimates their knowledge. We therefore express both judgments in the same unit. Travelers predict how many of five questions they can answer about previously encountered facts concerning the hotel they select. Their actual number correct is subtracted from their prediction. Someone who predicts four correct answers and gets two has overestimated by two. Another traveler who also remembers two facts but predicts two is accurately calibrated. The prediction and the quiz must refer to the same hotel and the same set of facts.
 
-Traditional web search can itself produce misplaced confidence. Ward (2021) found that people sometimes attributed knowledge accessible through internet search to themselves. Fisher et al. (2022) identified a closer parallel to our measure. Participants who searched online for facts subsequently remembered less than those given the same material directly, yet their predictions did not consistently reflect that disadvantage. Together, these findings suggest that retrieving an answer successfully can provide a misleading basis for judging whether one could retrieve it again unaided.
+Traditional web search can itself produce misplaced confidence. Ward (2021) found that people sometimes attributed knowledge accessible through internet search to themselves.
 
 Reading a synthesized comparison may make a hotel’s benefits easy to follow without requiring the traveler to retrieve each detail independently. Constable et al. (2025) compared responses to answers drawn from ChatGPT and Google. For how-to questions, readers trusted the ChatGPT answers more and later answered fewer memory questions correctly. For trivia, neither difference was detected. Participants read prepared answers, and trust in an answer measures a different judgment from a prediction of one's own recall. Fernandes et al. (2026) also observed overestimation among both AI-assisted and unassisted participants on a reasoning task. In the hotel setting, we propose that ease of understanding an AI comparison may raise predicted recall more than it improves actual recall. Consumers who use AI-assisted search will show a greater illusion of information sufficiency than those who use traditional search (H1, confirmatory).
 
@@ -58,8 +58,6 @@ Denizci Guillet, B., & Mohammed, I. (2024). Understanding consumers' willingness
 
 Fernandes, D., Villa, S., Nicholls, S., Haavisto, O., Buschek, D., Schmidt, A., Kosch, T., Shen, C., & Welsch, R. (2026). AI makes you smarter but none the wiser: The disconnect between performance and metacognition. *Computers in Human Behavior, 175*, Article 108779. [https://doi.org/10.1016/j.chb.2025.108779](https://doi.org/10.1016/j.chb.2025.108779)
 
-Fisher, M., Smiley, A. H., & Grillo, T. L. H. (2022). Information without knowledge: The effects of Internet search on learning. *Memory, 30*(4), 375–387. [https://doi.org/10.1080/09658211.2021.1882501](https://doi.org/10.1080/09658211.2021.1882501)
-
 Gehlbach, H., Robinson, C. D., & Fletcher, A. (2024). The illusion of information adequacy. *PLOS ONE, 19*(10), Article e0310216. [https://doi.org/10.1371/journal.pone.0310216](https://doi.org/10.1371/journal.pone.0310216)
 
 Glikson, E., & Woolley, A. W. (2020). Human trust in artificial intelligence: Review of empirical research. *Academy of Management Annals, 14*(2), 627–660. [https://doi.org/10.5465/annals.2018.0057](https://doi.org/10.5465/annals.2018.0057)
@@ -90,7 +88,7 @@ Ward, A. F. (2021). People mistake the internet’s knowledge for their own. *Pr
 
 以下按正文引用列出项目已核对的最高证据层级。摘要级陈述限于摘要明确报告的研究问题、设计或发现。逐篇适用范围见[文献筛选清单](../03_reviews/literature-search/reference-register.md)。
 
-**【全文】（12 篇）** Alba (2000)、Borislow (2026)、Carlson (2009)、Constable (2025)、Denizci Guillet (2020)、Fernandes (2026)、Fisher (2022)、Gehlbach (2024)、Hadar (2014)、Melumad (2025)、Spatharioti (2025)、Ward (2021)。
+**【全文】（11 篇）** Alba (2000)、Borislow (2026)、Carlson (2009)、Constable (2025)、Denizci Guillet (2020)、Fernandes (2026)、Gehlbach (2024)、Hadar (2014)、Melumad (2025)、Spatharioti (2025)、Ward (2021)。
 
 **【摘要】（10 篇）** Ali (2023)、C. Li (2021)、Denizci Guillet (2024)、Glikson (2020)、Hu (2020)、Klingbeil (2024)、Lynch (1988)、Moon (2020)、Russo (1998)、Z. Li (2025)。
 

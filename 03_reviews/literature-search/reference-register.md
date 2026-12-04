@@ -1,6 +1,6 @@
 # 主研究文献筛选清单
 
-共 76 篇唯一 DOI。正文候选 22 篇，候补 31 篇，排除 23 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
+共 76 篇唯一 DOI。正文候选 21 篇，候补 31 篇，排除 24 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
 
 ## 正文候选
 
@@ -22,7 +22,6 @@
 | 开场/搜索 | [Luo Xiaoyan 等，2025 · Advancing information search through GenAI: the roles of search type, travel motive and GenAI customization level](https://doi.org/10.1108/ijchm-06-2024-0941) | 【摘要】 | 旅游信息搜索目的、动机、定制与 GenAI 采用；是情境研究，不能推出越来越多旅客实际用 AI 或记忆高估。 |
 | 开场/搜索 | [Spatharioti Sofia Eleni 等，2025 · Effects of LLM-based Search on Decision Making: Speed, Accuracy, and Overreliance](https://doi.org/10.1145/3706598.3714082) | 【全文】 | 作者已确认 CHI 正式版例外，仅限开场搜索过程。SUV 规格任务；LLM 更快且错误时过度依赖，准确时表现相近。 |
 | 搜索/H1 | [Fernandes Daniela 等，2026 · AI makes you smarter but none the wiser: The disconnect between performance and metacognition](https://doi.org/10.1016/j.chb.2025.108779) | 【全文】 | 两组均高估，不能据此断言 AI 相对传统搜索有更大的差值。自报 AI 素养与基准信任不同；DKE 的结论限模型、任务与样本。 作为H1限制和测量先例列入，不作为方向性证明。 |
-| 搜索/H1 | [Fisher Matthew 等，2022 · Information without knowledge: the effects of Internet search on learning](https://doi.org/10.1080/09658211.2021.1882501) | 【全文】 | 不能一律写成“预测显著更高”。这是网页检索与直接提供材料之比较。 |
 | 搜索/H1 | [Melumad Shiri 等，2025 · Experimental evidence of the effects of large language models versus web search on depth of learning](https://doi.org/10.1093/pnasnexus/pgaf316) | 【全文】 | 可引用两类搜索的差异；学习深度和建议质量不能直接替代酒店事实记忆测验。样本写 seven experiments, total N > 10,000。 作者指出单项事实查询可能无传统搜索优势；部分参与者自评学习更浅，不应引用作 AI 让人自信膨胀。 |
 | 搜索/H1 | [Ward Adrian F.，2021 · People mistake the internet’s knowledge for their own](https://doi.org/10.1073/pnas.2105061118) | 【全文】 | 传统搜索本身也可能出现高估，AI 与网页搜索的差异需要另行比较；精确中介系数不从摘要引。 |
 | 构念 | [Gehlbach Hunter 等，2024 · The illusion of information adequacy](https://doi.org/10.1371/journal.pone.0310216) | 【全文】 | 只获部分信息仍觉得判断依据充分。用于区分“我得到的信息够不够”与“我能记对几项”，不能为五题差值背书。 |
@@ -69,6 +68,7 @@
 
 | 章节 | 研究与原文 | 核验层级 | 可引用的范围或排除原因 |
 | --- | --- | --- | --- |
+| 搜索/H1 | [Fisher Matthew 等，2022 · Information without knowledge: the effects of Internet search on learning](https://doi.org/10.1080/09658211.2021.1882501) | 【全文】 | 作者于 2026-12-04 决定从主研究综述排除；后续修订不再引用。 |
 | H2b | [Kim Esther L. 等，2021 · Turning Discounts Into Profits: Factors Influencing Online Purchasing Decisions for Hotel Add-on Items](https://doi.org/10.1177/1938965520935397) | 【全文】 | 作者决定排除（2026-12-03）。研究聚焦基础房价的意外折扣与后续加购，未检验对所选酒店事实的记忆高估。 |
 | H2 | [Dimoka Angelika 等，2012 · On Product Uncertainty in Online Markets: Theory and Evidence1](https://doi.org/10.2307/41703461) | 【摘要】 | 二手车网络拍卖中的商品不确定性及价格溢价；未测消费者记忆，与酒店固定价任务距离大。 |
 | H2 | [GROHMANN ANTONIA 等，2025 · Earn More Tomorrow: Overconfidence, Income Expectations, and Consumer Indebtedness](https://doi.org/10.1111/jmcb.13157) | 【全文】 | 是相对排名偏差和观察关联；实验另操纵收入预期。正式卷期为 2025，2024 是在线年。 本轮筛选：金融投资、相对排名、借贷或金融配置离题，退出酒店消费推导。 |
