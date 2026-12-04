@@ -1,6 +1,6 @@
 # §1 草稿 · AI-Assisted versus Traditional Hotel Search
 
-**状态**：v1 草稿，待作者审阅。对应综述结构第 1 节（core search）。
+**状态**：第一节历史草稿。当前引用与测量定义以[英文综述](main-study-literature-review.md)为准。对应综述结构第 1 节（core search）。
 **本节任务**：交代 AI 搜索与传统搜索的过程差异及其对学习/记忆的影响，为 §2 的构念段开门。H1 不在本节出现（构念尚未定义）。
 
 ---
@@ -30,4 +30,4 @@ Critically, search may distort not only what people retain but also what they be
 
 ## 版本与引用
 
-【全文】已核对 Spatharioti 的 CHI 2025 正式版，作者同意仅用于开场。Constable 等是另一篇研究，考察答案形式、题型、信任和记忆表现。检索时两篇各自登记。[正式版](https://doi.org/10.1145/3706598.3714082) · [Constable](https://doi.org/10.1016/j.tele.2025.102311) · [Reference 必读](../03_reviews/reference-guide.md)
+【全文】已核对 Spatharioti 的 CHI 2025 正式版，作者同意仅用于开场。[正式版](https://doi.org/10.1145/3706598.3714082) · [Reference 必读](../03_reviews/reference-guide.md)

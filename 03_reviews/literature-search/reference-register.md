@@ -1,14 +1,14 @@
 # 主研究文献筛选清单
 
-共 76 篇唯一 DOI。正文候选 21 篇，候补 31 篇，排除 24 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
+共 77 篇唯一 DOI。正文候选 21 篇，候补 30 篇，排除 26 篇。存档中的第一轮结论按当时版本保留。当前查找和选用文献时，请先读 [Reference 必读](../reference-guide.md)。
 
 ## 正文候选
 
 | 章节 | 研究与原文 | 核验层级 | 可引用的范围或排除原因 |
 | --- | --- | --- | --- |
-| H1 边界 | [Constable Merryn D. 等，2025 · The paradox of information abundance: Answers provided by popular information-seeking tools lead to differences in trust, memorability and desire for more information](https://doi.org/10.1016/j.tele.2025.102311) | 【全文】 | 比较阅读不同来源的现成答案；分别检验信任、继续查找意愿和记忆，须区分题型。未测预计减实际。与 Spatharioti 为两篇。 |
+| H2b | [Ngobo，2004 · Drivers of customers’ cross-buying intentions](https://doi.org/10.1108/03090560410548906) | 【摘要】 | 增购意向涉及对供应商跨服务能力的判断与购买便利性。酒店能否兑现升级的额外价值是理论延伸。 |
+| H2 反方向 | [Li Yangchun 等，2026 · When “low price” temptations prevail: the role of decision reversibility and product knowledge](https://doi.org/10.1108/mip-09-2024-0696) | 【摘要】 | 仅用一句说明自认熟悉商品的人也可能受到广告低价吸引。保留 low-price temptation；不外推为酒店记忆高估导致选择低价。 |
 | H2 | [Borislow Samuel H. 等，2026 · Between Confidence and Clarity: Objective and Subjective Expertise Differentially Predict Use of Alignable and Nonalignable Product Attributes](https://doi.org/10.1002/bdm.70073) | 【全文】 | 选配组合的 WTP 是明确、重要的一项结果，可专引 Study 4。没有酒店订后固定价是/否，也没有以酒店记忆高估作预测量。 限 H2，勿用作 H2b。 |
-| H2 | [Hadar Liat 等，2014 · When Knowledge Is Demotivating: Subjective Knowledge and Choice Overload](https://doi.org/10.1177/0956797614539165) | 【全文】 | 18% 对 31% 是主效应，χ²=7.2，p=.007；不能把 7.5 或大选择集单独配给这两个百分比。 |
 | H2 | [Li Zeyuan 等，2025 · Understanding consumer personal traits in smart hotel choice: A diffusion of innovation approach](https://doi.org/10.1016/j.ijhm.2025.104273) | 【摘要】 | 推翻“酒店领域只研究知识与态度/出行”这种宽口径；未测预测−实际答题数或在三个已标价酒店中选择。 首批调全文再核实具体系数及直接／间接路径。 |
 | H2 记忆与选择 | [Lynch, Marmorstein & Weigold，1988 · Choices from Sets Including Remembered Brands](https://doi.org/10.1086/209155) | 【摘要】 | 实验 1–2 区分可回忆的品牌属性与总体评价，说明易提取且被判断有区分力的信息如何进入选择。该经典实验与“记得印象还是记得事实”直接对应。未测预测减实际、酒店选择或选贵。此稿新增，待作者审阅。OpenAlex 2026-12-04 被引 570。 |
 | H2 搜索中形成的偏好 | [Russo, Meloy & Medvec，1998 · Predecisional distortion of product information](https://doi.org/10.1177/002224379803500403) | 【摘要】 | 两项消费者选择实验，逐项比较两个品牌，后续信息的评价倾向支持暂时领先的品牌；领先品牌改变，该偏向也随之改变。限于选择前对信息的评价，未测记忆差值、房价或升级接受。OpenAlex 2026-12-04 被引 339；经典研究直接检验比较中形成的偏好，新增供作者审核。 |
@@ -37,7 +37,6 @@
 | H2 | [Han Tae-Im，2019 · Objective knowledge, subjective knowledge, and prior experience of organic cotton apparel](https://doi.org/10.1186/s40691-018-0168-7) | 【全文】 | 补作者 Tae-Im Han 和 DOI；横断面的群组差异无法证明知识高估导致多付。 |
 | H2 | [Tassiello Vito 等，2020 · How subjective knowledge influences intention to travel](https://doi.org/10.1016/j.annals.2019.102851) | 【全文】 | 实验证据可以说明结果方向依任务而变；“少出游”并非“订低价酒店”。 |
 | H2 价格 | [Thomas Manoj，2023 · Heuristic price theory: A model of pluralistic price evaluations](https://doi.org/10.1002/arcp.1087) | 【全文】 | 价格评价的理论模型。若用，仅说明一种价格可引发不同判断，不预测记忆高估者偏爱高房价。 |
-| H2 反方向 | [Li Yangchun 等，2026 · When “low price” temptations prevail: the role of decision reversibility and product knowledge](https://doi.org/10.1108/mip-09-2024-0696) | 【摘要】 | 不可逆购买情境下，自认懂的特定分组更容易受低价吸引。检查主客观分组原题；保留低价线索作为边界。 |
 | H2 替代解释 | [Kardes Frank R. 等，2004 · The Role of Selective Information Processing in Price-Quality Inference: Table 1](https://doi.org/10.1086/422115) | 【摘要】 | 价格作为质量线索；须核实实验的价格—质量信念与信息处理条件。 |
 | H2 竞争解释 | [Lynch John G. 等，2000 · Wine Online: Search Costs Affect Competition on Price, Quality, and Distribution](https://doi.org/10.1287/mksc.19.1.83.15183) | 【全文】 | 葡萄酒网店对价格和质量信息搜索成本分别操纵。降低质量搜索成本与简化价格比较可产生不同方向；未测记忆差值。 |
 | H2 边界 | [Li Chunxiao 等，2021 · To buy or not to buy? The effect of time scarcity and travel experience on tourists' impulse buying](https://doi.org/10.1016/j.annals.2020.103083) | 【摘要】 | 时间稀缺对旅游商品冲动购买的作用随旅行经验变化；过度自信为中介。多买与选贵要分开。 |
@@ -68,6 +67,8 @@
 
 | 章节 | 研究与原文 | 核验层级 | 可引用的范围或排除原因 |
 | --- | --- | --- | --- |
+| H2 | [Hadar Liat 等，2014 · When Knowledge Is Demotivating: Subjective Knowledge and Choice Overload](https://doi.org/10.1177/0956797614539165) | 【全文】 | 作者决定删除。选择集扩大后的购买意愿与候选酒店的所选价格不同。 |
+| H1 边界 | [Constable Merryn D. 等，2025 · The paradox of information abundance: Answers provided by popular information-seeking tools lead to differences in trust, memorability and desire for more information](https://doi.org/10.1016/j.tele.2025.102311) | 【全文】 | 作者决定删除。实验测量阅读体验与事后答题表现，没有要求预估成绩；不作为本研究记忆高估的证据。 |
 | 搜索/H1 | [Fisher Matthew 等，2022 · Information without knowledge: the effects of Internet search on learning](https://doi.org/10.1080/09658211.2021.1882501) | 【全文】 | 作者于 2026-12-04 决定从主研究综述排除；后续修订不再引用。 |
 | H2b | [Kim Esther L. 等，2021 · Turning Discounts Into Profits: Factors Influencing Online Purchasing Decisions for Hotel Add-on Items](https://doi.org/10.1177/1938965520935397) | 【全文】 | 作者决定排除（2026-12-03）。研究聚焦基础房价的意外折扣与后续加购，未检验对所选酒店事实的记忆高估。 |
 | H2 | [Dimoka Angelika 等，2012 · On Product Uncertainty in Online Markets: Theory and Evidence1](https://doi.org/10.2307/41703461) | 【摘要】 | 二手车网络拍卖中的商品不确定性及价格溢价；未测消费者记忆，与酒店固定价任务距离大。 |
@@ -79,7 +80,7 @@
 | H2 | [Piehlmaier Dominik M，2023 · The One-Man Show: The Effect of Joint Decision-Making on Investor Overconfidence](https://doi.org/10.1093/jcr/ucac054) | 【全文】 | 可说明同一概念存在多种操作化。不能用来证明酒店记忆差值会推高房价。 本轮筛选：金融投资、相对排名、借贷或金融配置离题，退出酒店消费推导。 |
 | H2 | [Pilgreen Daniel G. 等，2025 · The role of objective and subjective knowledge in tourists’ environmentally conscious travel decisions](https://doi.org/10.1108/cbth-05-2024-0154) | 【全文】 | 不能解释房价方向；自选环保样本限制外推。Measures 报 M=.753、SD=1.12，文字写客观减主观，却将正值解释为高估；两项均五级而声称跨度 −5 至 +5，也需原始计分表澄清。不可直接沿用计分。 建议排除正文；计分方向和报告范围需作者澄清。 |
 | H2 | [Remountakis Manolis 等，2023 · Using ChatGPT and Persuasive Technology for Personalized Recommendation Messages in Hotel Upselling](https://doi.org/10.3390/info14090504) | 【摘要】 | 消费者使用 AI 搜索与卖家用 AI 写广告是不同处理。不能援引为旅客记忆或升级因果效应。 |
-| H2 | [Rihn Alicia 等，2021 · Perceived subjective versus objective knowledge: Consumer valuation of genetically modified certification on food producing plants](https://doi.org/10.1371/journal.pone.0255406) | 【全文】 | 作者已决定从正文和活跃候选清单删除。此行仅作排除记录。点估计排序可引；不能把 $0.86 写成通过直接组间检验的差异，也不能把两个实验写成独立重复验证。商品类别知识与酒店特定记忆有别。 |
+| H2 | [Rihn Alicia 等，2021 · Perceived subjective versus objective knowledge: Consumer valuation of genetically modified certification on food producing plants](https://doi.org/10.1371/journal.pone.0255406) | 【全文】 | 作者已决定从正文和活跃候选清单删除。此行仅作排除记录。点估计排序可引；不能把 $0.86 写成通过直接组间检验的差异，也不能把两个实验写成独立重复验证。商品类别知识与候选酒店信息的记忆有别。 |
 | H2b | [Dowling Katharina 等，2021 · An experimental analysis of overconfidence in tariff choice](https://doi.org/10.1007/s11846-020-00425-w) | 【全文】 | 本研究检验功利性任务，享乐目标下反转是讨论与既有研究线索。一次性酒店升级费与不限使用的固定费计划含义不同。 本轮筛选：使用量或保险风险，与一次性订后升级不同，退出 H2b。 |
 | H2b | [Grubb Michael D.，2015 · Overconfident Consumers in the Marketplace](https://doi.org/10.1257/jep.29.4.9) | 【摘要】 | 不能推出所有固定费升级的接受率上升。 本轮筛选：使用量或保险风险，与一次性订后升级不同，退出 H2b。 |
 | H2b | [Luna-Cortés Gonzalo 等，2025 · Measuring Travel Insurance Literacy: Effect on Trust in Providers and Intention to Purchase](https://doi.org/10.1177/00472875231220944) | 【摘要】 | 能反驳“旅游附属服务从未研究知识和购买”的宽泛说法；所查证据未显示用留存高估预测固定费用的订后升级。 本轮筛选：使用量或保险风险，与一次性订后升级不同，退出 H2b。 |
