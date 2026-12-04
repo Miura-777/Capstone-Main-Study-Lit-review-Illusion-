@@ -1,6 +1,6 @@
 # Reference 必读｜HTMG4900 主研究的文献筛选与引用
 
-检索前先写下需要哪篇论文支持哪一句，再查看[逐篇筛选清单](literature-search/reference-register.md)。截至 2026-12-03，74 篇唯一 DOI 中有 20 篇正文候选、31 篇候补、23 篇排除。正文候选仍须按拟引用的句子核查；作者作最终取舍。[引用纪律](citation-policy.md)
+检索前先写下需要哪篇论文支持哪一句，再查看[逐篇筛选清单](literature-search/reference-register.md)。截至 2026-12-04，75 篇唯一 DOI 中有 21 篇正文候选、31 篇候补、23 篇排除。正文候选仍须按拟引用的句子核查；作者作最终取舍。[引用纪律](citation-policy.md)
 
 ## 一、什么研究能回答哪个问题？
 
