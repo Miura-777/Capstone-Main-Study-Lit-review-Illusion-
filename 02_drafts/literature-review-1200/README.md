@@ -1,0 +1,59 @@
+# Literature Review
+
+Once travelers have a shortlist, they compare what each hotel offers for its price. In a stated-choice experiment, listed price, discounts, ratings, and review volume influenced final bookings (Hu & Yang, 2020). We examine how travelers compare five shortlisted hotels, how accurately they judge what they remember, and whether that judgment relates to the price of the hotel they select and their subsequent acceptance of a paid upgrade.
+
+## Search Format and Memory Overestimation
+
+With traditional web search, travelers consult individual sources and assemble the comparison themselves. With AI-assisted search, they can request a synthesis and inspect its sources. In a vehicle comparison experiment, AI users completed tasks faster and issued fewer but more complex queries, although some relied on incorrect answers (Spatharioti, Rothschild, Goldstein, & Hofman, 2025). In learning experiments, participants who consulted AI syntheses subsequently gave less developed advice than those who followed web links (Melumad & Yun, 2025). Efficient comparison and subsequent learning are distinct outcomes. Some participants in the learning experiments recognized that their learning was shallower. The proposed mechanism depends on whether travelers recognize the limits of their recall.
+
+Gehlbach, Robinson, and Fletcher (2024) found that readers given only one side of an issue could feel as adequately informed as readers given both sides. Their study concerned the sufficiency of available evidence. Drawing on knowledge calibration research (Alba & Hutchinson, 2000), we define the *illusion of information sufficiency* as *overestimation of retained hotel information*. Travelers predict how many of five factual questions covering the five shortlisted hotels they will answer correctly. The predicted count minus the actual count measures calibration, with positive values indicating overestimation. Two travelers who each answer three questions correctly differ in overestimation if one predicted five correct and the other predicted three.
+
+Traditional search can also produce overestimation when users attribute externally accessible knowledge to themselves (Ward, 2021). However, comparing separate listings may give travelers occasions to notice forgotten details as they move between properties. An AI synthesis presents those details together. A traveler can follow the comparison without retrieving the breakfast policy of the first property when assessing the second. Ease of following the comparison may then offer a misleading cue to what the traveler will remember unaided. We propose that this can raise travelers’ expectations of later recall more than it improves recall itself. Consumers who use AI-assisted search will show a greater illusion of information sufficiency than those who use traditional search (H1, confirmatory).
+
+## Hotel Choice and Paid Upgrades
+
+The primary outcome is the listed price of the selected hotel. Consumers can choose using remembered attributes or an overall evaluation, depending on which information is accessible and seems diagnostic (Lynch, Marmorstein, & Weigold, 1988). Travelers who overestimate what they remember may feel equipped to judge whether a premium is worthwhile. Consider a traveler who remembers forming a favorable impression during the search but can recall only one of several amenities that informed it. If the traveler believes those details are still accessible, the impression may seem a sufficient basis for paying a premium. The same reasoning can favor saving money when a lower-priced property appears to meet the traveler’s needs. In research on low-price temptation, even consumers who felt knowledgeable could be attracted to an advertised low price (Y. Li, Liu, Su, Feng, & Yu, 2026).
+
+In a study of smart hotels, Z. Li, Jo, and Xue (2025) linked consumer traits, including subjective knowledge and innovativeness, to higher purchase intentions and willingness to pay. They elicited monetary valuations through an auction procedure. Some consumers who feel knowledgeable may genuinely know more. Borislow and Bartels (2026, Study 4) addressed that distinction in car and wine customization. Objective expertise predicted selection of higher-value features. Subjective expertise predicted higher stated valuations even after accounting for objective expertise and the number of high-value features selected. The hotel study connects perceived knowledge with valuation in hospitality. The customization study shows why that relationship can persist after allowing for expertise. Applying it here requires two further steps, from subjective expertise to overestimated recall and from stated valuation to choice among posted prices. Direct evidence linking this memory gap to hotel price choice remains limited. A greater illusion of information sufficiency will be associated with a higher likelihood of choosing a more expensive hotel (H2, exploratory).
+
+The secondary outcome is acceptance of a hypothetical upgrade at a fixed fee after selecting a hotel. Using actual hotel upgrade bids, Denizci Guillet and Mohammed (2024) found that four dimensions of psychological distance were positively associated with bid amounts. Guests’ valuations of upgrade benefits thus varied with the booking context. For our fixed-fee offer, acceptance indicates that the guest would take the upgrade at that particular price. The maximum amount the guest would pay remains unknown. Ngobo (2004) found that cross-buying intentions were associated with customers’ assessments of a provider’s ability to deliver quality across services and with purchasing convenience. Customers’ prior experience with the provider had a weaker association. Travelers may extend a favorable hotel evaluation to an upgrade if they expect the hotel to deliver its promised benefits. The memory gap concerns the whole shortlist. It can be related to upgrade acceptance, but cannot establish how much a traveler remembers about the selected room alone. Direct evidence on this association remains limited. A greater illusion of information sufficiency will be associated with a higher likelihood of accepting a paid upgrade for the chosen hotel (H2b, exploratory).
+
+## Baseline Trust in AI
+
+Baseline trust is travelers’ general trust in AI, measured before search in both groups. Ali, Yasar, Ali, and Dogan (2023) linked trust in personalized ChatGPT travel recommendations to behavioral intentions. In an incentivized experiment, greater trust in the adviser was associated with greater reliance on advice (Klingbeil, Grützner, & Schreck, 2024). The tourism study captures intentions about a particular recommendation, while the experiment observes advice taking. Neither directly tests whether prior trust changes the accuracy of memory judgments. A traveler can trust a recommendation and still accurately anticipate forgetting its details. We propose that travelers with higher baseline trust may rely more readily on an AI comparison, leaving fewer occasions to notice gaps in recall. In the traditional search condition, that same level of trust offers less reason to rely on a comparison assembled from individual listings. Trust in AI positively moderates the effect of search type on the illusion of information sufficiency, such that the effect of AI-assisted search is stronger among consumers with higher trust in AI (H3, confirmatory).
+
+If trust amplifies the difference in overestimation and overestimation relates to chosen price, the indirect association should also vary with trust. Travelers predict their quiz score before choosing, but the actual score is obtained after the choice. This timing limits causal interpretation of the proposed indirect association. The indirect effect of AI-assisted search on choosing the more expensive hotel, through the illusion of information sufficiency, is stronger for consumers with higher trust in AI (H4, exploratory).
+
+![Conceptual framework showing H1, H2, H2b and H3](framework.png)
+
+*Figure 1.* Conceptual framework. H3 moderates the H1 path. H4 concerns the conditional indirect association between search format and selected price through memory overestimation.
+
+# References
+
+Alba, J. W., & Hutchinson, J. W. (2000). Knowledge calibration: What consumers know and what they think they know. *Journal of Consumer Research, 27*, 123–156. [doi:10.1086/314317](https://doi.org/10.1086/314317)
+
+Ali, F., Yasar, B., Ali, L., & Dogan, S. (2023). Antecedents and consequences of travelers' trust towards personalized travel recommendations offered by ChatGPT. *International Journal of Hospitality Management, 114*, 103588. [doi:10.1016/j.ijhm.2023.103588](https://doi.org/10.1016/j.ijhm.2023.103588)
+
+Borislow, S. H., & Bartels, D. M. (2026). Between confidence and clarity: Objective and subjective expertise differentially predict use of alignable and nonalignable product attributes. *Journal of Behavioral Decision Making, 39*(2), e70073. [doi:10.1002/bdm.70073](https://doi.org/10.1002/bdm.70073)
+
+Denizci Guillet, B., & Mohammed, I. (2024). Understanding consumers' willingness to pay for online upselling of hotel rooms through the lens of psychological distance. *Tourism Management, 103*, 104887. [doi:10.1016/j.tourman.2024.104887](https://doi.org/10.1016/j.tourman.2024.104887)
+
+Gehlbach, H., Robinson, C. D., & Fletcher, A. (2024). The illusion of information adequacy. *PLOS ONE, 19*(10), e0310216. [doi:10.1371/journal.pone.0310216](https://doi.org/10.1371/journal.pone.0310216)
+
+Hu, X., & Yang, Y. (2020). Determinants of consumers’ choices in hotel online searches: A comparison of consideration and booking stages. *International Journal of Hospitality Management, 86*, 102370. [doi:10.1016/j.ijhm.2019.102370](https://doi.org/10.1016/j.ijhm.2019.102370)
+
+Klingbeil, A., Grützner, C., & Schreck, P. (2024). Trust and reliance on AI — An experimental study on the extent and costs of overreliance on AI. *Computers in Human Behavior, 160*, 108352. [doi:10.1016/j.chb.2024.108352](https://doi.org/10.1016/j.chb.2024.108352)
+
+Li, Y., Liu, H., Su, W., Feng, C., & Yu, S. (2026). When “low price” temptations prevail: The role of decision reversibility and product knowledge. *Marketing Intelligence & Planning, 44*, 570–589. [doi:10.1108/MIP-09-2024-0696](https://doi.org/10.1108/MIP-09-2024-0696)
+
+Li, Z., Jo, W., & Xue, P. (2025). Understanding consumer personal traits in smart hotel choice: A diffusion of innovation approach. *International Journal of Hospitality Management, 130*, 104273. [doi:10.1016/j.ijhm.2025.104273](https://doi.org/10.1016/j.ijhm.2025.104273)
+
+Lynch, J. G., Jr., Marmorstein, H., & Weigold, M. F. (1988). Choices from sets including remembered brands: Use of recalled attributes and prior overall evaluations. *Journal of Consumer Research, 15*, 169–184. [doi:10.1086/209155](https://doi.org/10.1086/209155)
+
+Melumad, S., & Yun, J. H. (2025). Experimental evidence of the effects of large language models versus web search on depth of learning. *PNAS Nexus, 4*(10), pgaf316. [doi:10.1093/pnasnexus/pgaf316](https://doi.org/10.1093/pnasnexus/pgaf316)
+
+Ngobo, P. V. (2004). Drivers of customers’ cross-buying intentions. *European Journal of Marketing, 38*, 1129–1157. [doi:10.1108/03090560410548906](https://doi.org/10.1108/03090560410548906)
+
+Spatharioti, S. E., Rothschild, D., Goldstein, D. G., & Hofman, J. M. (2025). Effects of LLM-based search on decision making: Speed, accuracy, and overreliance. In *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems* (pp. 1–15). New York, NY: Association for Computing Machinery. [doi:10.1145/3706598.3714082](https://doi.org/10.1145/3706598.3714082)
+
+Ward, A. F. (2021). People mistake the internet’s knowledge for their own. *Proceedings of the National Academy of Sciences, 118*(43), e2105061118. [doi:10.1073/pnas.2105061118](https://doi.org/10.1073/pnas.2105061118)
