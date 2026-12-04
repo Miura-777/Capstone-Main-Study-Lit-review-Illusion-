@@ -1,11 +1,44 @@
-# Capstone-Main-Study-Lit-review-Illusion-
-HTMG4900 Capstone
-Literature Review
-研究问题：AI 辅助搜索（vs 传统搜索）是否会放大旅客对所选酒店的信息充分错觉（illusion of information sufficiency；报告用名 "overestimation of retained hotel information"），这种错觉是否与选择更贵的酒店相关联；trust in AI 是否调节第一段路径。
-学科与主题：消费者行为 × 酒店管理（hospitality & tourism marketing）；AI 介导的信息搜索与酒店预订决策。
-成稿用途：原创论文中的 Literature Review 章节（capstone 研究论文的 LR 部分，服务 H1–H4 假设推导）。
-综述类型：叙述性。理由是目标是立构念、建机制、推假设，不是穷举某领域的所有研究；系统性/范围综述都不适用。
-目标期刊与作者指南链接：无目标期刊——CUHK HTMG4900 课程 capstone（导师 Sungwoo Choi），格式从课程要求。
-成稿语言、字数与引用格式：英文；2000 字；APA 7。
-已有材料：种子文献 registry 29 篇（paper-registry.md，含 12 篇全文）；旧骨架草稿 LR-hypotheses-draft.md；已定稿的 H2 段 v2；G1–G4 定向检索记录；pilot 数据与 Handoff 文件（handoff-ai-search.txt）。
-原文可访问范围：混合。全文级 12 篇已在本工作区 literature\；摘要级约 10 篇（稿中限写弱句）；元数据级 3 篇（仅引用级）；1 篇损坏（main.md）；Gehlbach (PLOS ONE) 与 Spatharioti (arXiv) 开放获取；Fernandes、Borislow & Bartels 全文已在别处下载、待拷入后升级。
+# HTMG 4900 主研究｜AI 酒店搜索、记忆高估与预订选择
+
+[当前英文综述与 APA 6 参考文献](02_drafts/main-study-literature-review.md) · [Word 审阅版](02_drafts/main-study-literature-review.docx)
+
+**协作者检索入口**　[Reference 必读：筛选规则与引用边界](03_reviews/reference-guide.md) · [当前逐篇清单](03_reviews/literature-search/reference-register.md)
+
+
+旅客用 AI 助手或传统搜索查看同一份五家酒店的候选名单。我们想知道：**搜索方式会改变旅客对自己记忆的判断吗？高估自己记住了多少的人，是否倾向于在这份名单里选择价格更高的酒店？**
+
+这是香港中文大学 HTMG 4900 Capstone（导师 Sungwoo Choi）的**主研究提案**。本仓库用于协作撰写约 2,000 词的英文叙述性文献综述，按 APA 6 引用，为 H1–H4 提供理论依据。下文区分已完成的 pilot 观察与主研究待检验的预测。
+
+## 我们所说的 *illusion* 是什么？
+
+报告用语为 **overestimation of retained hotel information**（对酒店信息记忆的高估）。这里的 *illusion* 有明确对象：一位旅客对**候选名单中五家酒店的已展示事实**的记忆判断。五道事实题合计覆盖这五家酒店；自评题询问旅客预计能答对多少题。
+
+> In this study, *overestimation of retained hotel information* is the extent to which travelers expect to answer more factual questions about the five shortlisted hotels correctly than they actually answer correctly from memory.
+
+拟用五道题测量。假设两位旅客都答对了两题，甲预估自己能答对五题，乙预估能答对两题。两人的记忆成绩相同，甲高估了三题，乙的估计准确。计算时用**预计答对题数减去实际答对题数**，正值表示高估，零表示准确，负值表示低估。
+
+这一做法借鉴消费研究中的 *knowledge calibration*，即比较自我判断与客观表现。早期草稿使用的 *illusion of information sufficiency* 源于一个相邻问题，即人会在只看到部分相关信息时觉得依据已足够。阅读旧稿时，应留意论文测量的是信息充足感、记忆成绩，还是对成绩的高估。[Alba & Hutchinson, 2000](https://doi.org/10.1086/314317) · [Gehlbach et al., 2024](https://doi.org/10.1371/journal.pone.0310216)
+
+## 主研究打算检验什么？
+
+| 假设 | 拟检验的关系 |
+| --- | --- |
+| H1 · 搜索方式 | 与传统搜索相比，AI 辅助搜索组是否更容易高估对酒店信息的记忆？ |
+| H2 · 酒店选择 | 在固定的五家酒店中，更大的记忆高估是否与更高的所选房价相关？ |
+| H2b · 付费升级（探索性） | 更大的记忆高估是否与接受所选酒店的固定费用付费升级相关？ |
+| H3 · AI 信任 | 对 AI 的信任越高，两种搜索方式在记忆高估上的差异是否越大？ |
+| H4 · 条件间接效应 | 搜索方式经由记忆高估与所选房价之间的间接关联，是否随对 AI 的信任而增强？ |
+
+上表概括研究问题。文献综述覆盖全部假设与构念论证，不是只服务 H2。H2 的逐句文献审查以团队定稿的 v2 正文为准。
+
+**为什么保留价格？** 所选房价是可以直接记录的预订结果。Pilot 中，AI 组较倾向选择 San Carlo（€145，评分 9.5），而预算内酒店的价格与评分同向排列。按评分选择也能产生这一结果；pilot 没有测量记忆高估。因此，H2 的文献任务是说明为什么可能出现这个方向，同时交代其他解释。仅凭这一组酒店选择，无法单独估计旅客对价格变化的敏感度。
+
+**怎样解释测量时序？** 拟议流程为搜索 → 预估答对题数 → 选择酒店 → 记忆测验。选前预计答对数与选后实际答对数均针对覆盖五家候选酒店的同一组五题。测验应覆盖参与者实际看到的事实，例如"公共交通站"是否指地铁站，取决于页面展示了什么。由于实际成绩在选店后取得，H2 可检验记忆高估与所选价格的关联，因果方向仍待验证。团队另设一道探索性的付费升级题（对应 H2b）：旅客选定酒店后，看到针对该酒店的固定费用付费升级要约，回答接受或拒绝。升级的具体内容与金额属问卷定稿（methodology）范围，不在文献综述论证；综述的任务是说明为什么纳入这一设计——它把记忆高估的下游后果从一次性的选店延伸到订后支出决策，而付费升级恰是酒店业真实存在的营收场景与学界既有 DV。该题安排在记忆测验之后、中间插 filler 且不给测验反馈；分析时将控制所选酒店的挂牌价与评分。此为假设性选择，存在 hypothetical bias，将在 limitation 中说明。
+
+> **版本记录**：H2b 于 2026-12-02 上午曾被写作"旺季涨价接受阶梯题"（commit 70ec8a4），当日经导师确认改回**固定费用付费升级**，本提交完成回改。以付费升级为准，旺季阶梯题作废。
+
+## 协作者现在从哪里开始？
+
+1. **核对材料版本。** 项目记录列有 H2 v2、含 29 篇种子文献的 `paper-registry.md`（其中 12 篇有全文）、G1–G4 检索记录和旧稿 `LR-hypotheses-draft.md`。本轮准备时，仓库还缺正式 H2 v2、清单及所引原文的对应位置。先补齐正文、书目和可读原文链接，再记录三位审查者共用的提交版本。[原文目录](01_raw_sources/) · [草稿目录](02_drafts/)
+2. **独立审查 H2 的关键推论。** Codex、Gemini、Kimi 各自检查同一段 v2。每篇引文都要回答三个问题：研究测了什么、结果是什么、能支持 H2 的哪一句。优先辨别论文是否同时测量了记忆高估与价格选择；只有摘要或元数据时标明证据范围。[第一轮审查说明及提交入口](03_reviews/h2-round-01/README.md)
+3. **按原文处理分歧。** 作者对照三份审查意见，决定哪些主张可保留、哪些需收窄，再修订英文综述。修改在工作分支提交，通过 PR 交作者审核后合并。
